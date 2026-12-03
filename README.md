@@ -4,7 +4,9 @@ My general research interests span multi-task learning, foundation models, in-co
 
 I did my Ph.D. at CMU with [Eric P. Xing](https://www.cs.cmu.edu/~epxing/), where I did my thesis on Context-Adaptive Machine Learning.
 
-Currently: Building something new. Please get in contact if you work on or around biological AI at pharmas, CROs, frontier labs, BioML platforms, or data brokerages.
+> Currently: **Building something new**
+> 
+> If you work on or around biological AI at pharmas, CROs, frontier labs, BioML platforms, or data brokerages, I'd love to treat you to a coffee and chat.
 
 Previously: [Founding Scientist, GenBio AI](https://genbio.ai/) / [Genesis Therapeutics](https://genesistherapeutics.ai/) / [Baker Lab](https://www.bakerlab.org/) / [Indeed](https://indeed.com/) / [Klavins Lab](http://klavinslab.org/) / [Amazon](https://www.amazon.com/)
 
