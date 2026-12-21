@@ -6,7 +6,7 @@ I did my Ph.D. at CMU with [Eric P. Xing](https://www.cs.cmu.edu/~epxing/), wher
 
 > Currently: **Building something new**
 > 
-> If you work on or around biological AI at pharmas, CROs, frontier labs, BioML platforms, or data brokerages, I'd love to treat you to a coffee and chat.
+> If you work on or around biological AI at pharmas, CROs, frontier labs, BioML platforms, or data brokerages, please reach out!
 
 Previously: [Founding Scientist, GenBio AI](https://genbio.ai/) / [Genesis Therapeutics](https://genesistherapeutics.ai/) / [Baker Lab](https://www.bakerlab.org/) / [Indeed](https://indeed.com/) / [Klavins Lab](http://klavinslab.org/) / [Amazon](https://www.amazon.com/)
 
