@@ -2,7 +2,7 @@ I build foundation models for therapeutics development.
 
 My general research interests span multi-task learning, foundation models, in-context learning, and heterogeneous & rare diseases.
 
-I did my Ph.D. at CMU with [Eric P. Xing](https://www.cs.cmu.edu/~epxing/), where I did my thesis on Context-Adaptive Machine Learning.
+I did my Ph.D. at CMU with [Eric P. Xing](https://www.cs.cmu.edu/~epxing/), where I studied Context-Adaptive Machine Learning.
 
 > Currently: **Building something new**
 > 
